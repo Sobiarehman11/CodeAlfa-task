@@ -1,0 +1,60 @@
+body {
+    background-color: rgba(13, 69, 136, 0.941)
+}
+
+
+.head {
+    color: rgb(239, 239, 234);
+    font-style: oblique;
+    text-align: center;
+    padding-top: 20px;
+
+}
+
+
+main {
+    width: 60%;
+    height: 500px;
+    margin: auto;
+    margin-top: 50px;
+    box-shadow: 10px 10px 30px rgb(65, 2, 2);
+    border-radius: 40px;
+    position: relative;
+    overflow: hidden;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.5s ease;
+    position: absolute;
+}
+
+.btn {
+
+    align-items: center;
+    text-align: center;
+    margin-top: 15px;
+
+}
+
+.btna {
+    width: 100px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: rgb(177, 51, 51);
+    box-shadow: inset 0 0 o o rgb(50, 1, 1);
+    transition: ease-out 0.3s;
+    font-size: 1rem;
+    font-style: oblique;
+    outline: none;
+}
+
+.btna:hover {
+    box-shadow: inset 300px 0 0 0 rgb(54, 236, 224);
+    cursor: pointer;
+    color: black;
+
+}
